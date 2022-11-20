@@ -14,4 +14,4 @@
   - section : 하위 목차
 - `jupyter-book build book`
 - git add - commit - push 진행
-- `ghp-import -n -p -f book/_build/html -m "[commit 메시지]"`
+- `ghp-import -n -p -f book/_build/html -m "[commit 메시지]"` : gh-pages 브랜치에 자동 commit됨

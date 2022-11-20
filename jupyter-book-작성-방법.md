@@ -14,3 +14,10 @@
 3. `jupyter-book build book` 실행
 4. git add - commit - push 진행
 5. `ghp-import -n -p -f book/_build/html -m "[commit 메시지]"` : gh-pages 브랜치에 자동 commit됨
+
+***
+
+> 참고 repo
+- https://github.com/Pseudo-Lab/All-About-ViT
+- https://github.com/Pseudo-Lab/Tutorial-Book
+- https://github.com/Pseudo-Lab/SegCrew-Book

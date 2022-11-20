@@ -10,7 +10,7 @@
 ## 페이지 추가
 1. `book/docs/` 에 `.md` 또는 `.ipynb` 파일 추가
 2. `_toc.yml`에서 목차 수정
-  - file : 파일명
+   - file: 파일명
 3. `jupyter-book build book` 실행
 4. git add - commit - push 진행
 5. `ghp-import -n -p -f book/_build/html -m "[commit 메시지]"` : gh-pages 브랜치에 자동 commit됨

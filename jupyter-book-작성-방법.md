@@ -8,7 +8,7 @@
   - repository - url : 해당 repo url
 
 ## 페이지 추가
-- book/docs/ 에 `.md` / `.ipynb` 파일 추가
+- `book/docs/` 에 `.md` 또는 `.ipynb` 파일 추가
 - `_toc.yml`에서 목차 수정
   - file : 파일명
   - section : 하위 목차

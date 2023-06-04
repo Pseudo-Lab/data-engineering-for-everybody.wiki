@@ -1,7 +1,7 @@
 ## Requirements
 - `pip install jupyter-book` (https://jupyterbook.org/en/stable/intro.html)
 - `pip install ghp-import` (https://pypi.org/project/ghp-import)
-- `pip install urllib3==1.26.6`
+- `pip install urllib3==1.26.6` (선택 - jupyter-book 명령어 실행 시 urllib 관련 오류 발생할 경우 설치하시면 됩니다!)
 - repo Settings 설정<br><img src="https://user-images.githubusercontent.com/41580746/204826874-69a2c97f-31a9-485d-a04c-283d4f104e44.png" width=70%>
 
 ## 기본 정보 수정
